@@ -1,0 +1,1 @@
+* Positioning is GOD. Have a large number of cards use 'All targets within Y range', 'Farthest X targets within Y range', 'Random X targets within Y range', etc.  
