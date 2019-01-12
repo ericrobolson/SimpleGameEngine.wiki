@@ -1,0 +1,3 @@
+A FPS fighting game, where you are in a room and try to kill other players with weapons littered around the room. Last man standing wins.
+
+What makes this unique is that each person is a voxel sprite, and each person has blood that flows through veins. Weapons deal damage to skin, and eventually blood comes out. People bleed out. Adjust to make a tense encounter that lasts no longer than 15/20 minutes
