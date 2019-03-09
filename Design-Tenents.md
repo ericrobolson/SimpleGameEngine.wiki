@@ -1,1 +1,4 @@
-* Positioning is GOD. Have a large number of cards use 'All targets within Y range', 'Farthest X targets within Y range', 'Random X targets within Y range', etc.  
+* The goal is to provide exciting gameplay, with a gradual crescendo of epic fights
+* Games should average 20-30 minutes a match, with an upper hard bound of 45 minutes
+* Small, team based combat
+* Simple mechanics, deep gameplay
