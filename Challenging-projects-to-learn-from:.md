@@ -18,6 +18,8 @@ This is a list of possible projects to learn more about coding:
 * Some of an ECMAScript implementation.
 * Concurrent data structures: futures/promises, queues, etc.
 * A simple roguelike game.
+* A distributed database.
+* Reading from a raw filesystem dump
 
 
 
