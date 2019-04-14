@@ -1,3 +1,5 @@
+> Everything is made from smaller components. Understand each of those components better and you'll understand the entire system better.
+
 This is a list of possible projects to learn more about coding:
 * Raytracing algorithm
 * Compression (lossless, lossy, image, audio, texture, video)
